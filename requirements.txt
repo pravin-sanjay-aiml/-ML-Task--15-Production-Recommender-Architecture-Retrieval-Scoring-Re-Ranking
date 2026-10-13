@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+implicit
+faiss-cpu
+tensorflow
+jupyter
+nbconvert
+nbformat

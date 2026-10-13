@@ -1,0 +1,37 @@
+{
+  "phase": 1,
+  "title": "The Three-Stage Architecture",
+  "notebook": "01_phase1_three_stage_architecture.ipynb",
+  "checks_passed": 4,
+  "checks_total": 4,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Three-stage pipeline described (diagram + stage table: input/output, cost, objective, model)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Why retrieval must be fast/coarse and scoring slow/precise \u2014 supported by a measured scoring-cost extrapolation",
+      "passed": true,
+      "detail": "all 9742 items 19 ms vs 300 candidates 12 ms; 1M items \u2248 2 s"
+    },
+    {
+      "check": "Why re-ranking is a separate stage (list-level/business objectives) \u2014 explained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Tasks 11\u201314 models mapped onto retrieval / scoring / re-ranking",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "NeuMF ms to score all movies for one user": 19.5,
+    "NeuMF ms to score 300 candidates": 11.5,
+    "NeuMF \u00b5s per pair (batched)": 2.0,
+    "extrapolated seconds to score a 1M catalog": 2.0
+  },
+  "saved_at": "2026-10-13 08:03:03"
+}

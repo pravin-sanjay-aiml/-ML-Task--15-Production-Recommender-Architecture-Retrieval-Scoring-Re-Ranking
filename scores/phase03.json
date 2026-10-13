@@ -1,0 +1,55 @@
+{
+  "phase": 3,
+  "title": "Two-Tower Retrieval Models",
+  "notebook": "03_phase3_two_tower.ipynb",
+  "checks_passed": 6,
+  "checks_total": 6,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Two-tower architecture explained (towers meet only at the dot product \u2192 item embeddings pre-computable); NeuMF contrast explained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Query tower (user ID + recent-genre mix) and candidate tower (item ID + genre multi-hot) built in Keras",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Trained with a sampled-softmax retrieval loss (in-batch negatives + logQ correction), 3 seeds, early stopping on validation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Retrieval quality compared with popularity, Task 12 ALS and NeuMF using bootstrap CIs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Full candidate-tower embedding matrix pre-computed and saved (item_embeddings.npy, one row per catalog movie)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved embeddings reproduce the online tower score exactly",
+      "passed": true,
+      "detail": "0.0e+00"
+    }
+  ],
+  "metrics": {
+    "two-tower NDCG@10 (3 seeds)": 0.0408,
+    "two-tower HR@10 (3 seeds)": 0.076,
+    "two-tower \u2212 ALS NDCG CI": [
+      -0.0058,
+      0.0155
+    ],
+    "two-tower recall@100": 0.3497,
+    "ALS NDCG@10": 0.0358,
+    "NeuMF NDCG@10": 0.0263,
+    "popularity NDCG@10": 0.0188,
+    "ms: one user vs all items, two-tower": 0.289,
+    "ms: one user vs all items, NeuMF": 40.9
+  },
+  "saved_at": "2026-10-13 08:03:26"
+}

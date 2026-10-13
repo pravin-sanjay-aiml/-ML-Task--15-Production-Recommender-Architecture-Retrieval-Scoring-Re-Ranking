@@ -1,0 +1,54 @@
+{
+  "phase": 2,
+  "title": "Similarity Measures for Candidate Generation",
+  "notebook": "02_phase2_similarity_measures.ipynb",
+  "checks_passed": 6,
+  "checks_total": 6,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Cosine / dot / Euclidean formulas stated; normalised-vector identity \u00bd\u2016q\u2212x\u2016\u00b2 = 1 \u2212 cos verified numerically",
+      "passed": true,
+      "detail": "max error 3.6e-07"
+    },
+    {
+      "check": "Normalised embeddings give identical rankings under dot, cosine and Euclidean",
+      "passed": true,
+      "detail": "100%"
+    },
+    {
+      "check": "Item-embedding norm vs popularity correlation measured",
+      "passed": true,
+      "detail": "\u03c1 = +0.154"
+    },
+    {
+      "check": "Three-measure comparison table for one sample query (rank under each measure, popularity, norm)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Items appearing under one measure but not the others identified and related to popularity",
+      "passed": true,
+      "detail": "{'dot': 0, 'cosine': 5, 'euclidean': 0}"
+    },
+    {
+      "check": "Effect generalised to all 610 users (popularity/norm of top-10 per measure, overlaps, retrieval quality)",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "norm~popularity Spearman": 0.154,
+    "mean popularity percentile of top-10 | dot": 0.855,
+    "NDCG@10 (retrieval pool) | dot": 0.0073,
+    "mean popularity percentile of top-10 | cosine": 0.807,
+    "NDCG@10 (retrieval pool) | cosine": 0.0086,
+    "mean popularity percentile of top-10 | euclidean": 0.848,
+    "NDCG@10 (retrieval pool) | euclidean": 0.007,
+    "dot \u2212 cosine popularity CI": [
+      0.044,
+      0.051
+    ]
+  },
+  "saved_at": "2026-10-13 08:03:11"
+}
